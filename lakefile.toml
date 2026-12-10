@@ -1,0 +1,9 @@
+name = "vesper"
+defaultTargets = ["Vesper", "check"]
+
+[[lean_lib]]
+name = "Vesper"
+
+[[lean_exe]]
+name = "check"
+root = "Check"
