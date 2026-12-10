@@ -169,6 +169,7 @@ def rules : List Rule := [
   ⟨"panes", 15, [("TLMP", 40)]⟩,
   ⟨"flea-sale", 15, [("FLEA", 60), ("BELL", -40)]⟩,
   ⟨"civic", 15, [("PWC", 50)]⟩,
+  ⟨"quiet", 15, [("VER", -80), ("PWC", -60), ("BRSI", -40), ("HMA", 60), ("NITE", 50)]⟩,
   ⟨"storm", 0, [("SFL", -300), ("QUAY", -150), ("HMA", -120), ("NITE", -100), ("VFX", -100), ("VBPL", -100), ("PWC", 80)]⟩,
   ⟨"superstorm", 0, [("SFL", -700), ("QUAY", -350), ("HMA", -350), ("NITE", -250), ("VFX", -300), ("VBPL", -250), ("PWC", 300)]⟩,
   ⟨"snow", 0, [("VBPL", 150), ("PWC", 120), ("SFL", -100), ("BELL", 80)]⟩,
