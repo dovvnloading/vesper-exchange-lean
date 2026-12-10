@@ -129,7 +129,7 @@ def main (args : List String) : IO UInt32 := do
   IO.println "ONE ORDER AGAINST THE SAME ORDER CUT UP (the contractor at $20.00, depth $9,000)"
   let whole := buyCost 9000 2000000 0
   let halves := buyCost 9000 1000000 0 + buyCost 9000 1000000 1000000
-  let eight := (List.range 8).foldl (fun s i => s + buyCost 9000 250000 ((i : Int) * 250000)) 0
+  let eight := (List.range 8).foldl (fun (s : Nat) (i : Nat) => s + buyCost 9000 250000 ((i : Int) * 250000)) 0
   let eightOld := 8 * buyCostOld 9000 250000
   IO.println s!"  $20,000 as one order: ${whole}. As two: ${halves}. As eight: ${eight}."
   IO.println s!"  Under the rule first shipped, as two: ${2 * buyCostOld 9000 1000000}; as eight: ${eightOld}."

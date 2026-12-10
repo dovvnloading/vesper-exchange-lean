@@ -126,6 +126,9 @@ theorem split_sell_never_better (depth a b : Nat) (x : Int) (hd : 0 < depth)
   have h := div_add_le (a := sellNum depth a x) (b := sellNum depth b (x - a)) hden
   unfold sellProceeds
   rw [e]
+  generalize sellNum depth a x / den depth = fa at h ⊢
+  generalize sellNum depth b (x - a) / den depth = fb at h ⊢
+  generalize (sellNum depth a x + sellNum depth b (x - a)) / den depth = fw at h ⊢
   omega
 
 /-- A sale is at a price above nothing while what the account has sold lately, with this order,
